@@ -22,8 +22,10 @@ funded by the SMART SEED Award.
 I recently left the U.S. government to found [Arkaic](https://arkaic.inc). Our
 dual-use platform, [Evolve](https://arkaic.inc/evolve/), is built for
 distributed experimentation, simulation, and design, cutting the time it takes
-to find optimal designs.
+to find optimal designs. Evolve is currently in private beta. We are also
+pursuing SBIR awards for U.S. government R&D and welcome subcontracting
+opportunities.
 
-If your team runs expensive simulations or wants faster design loops,
-[send me an email](mailto:brandonlgusto@protonmail.com). I'm always glad to
-talk through a problem or show what Evolve can do.
+If your team runs expensive simulations, wants faster design loops, or is
+looking for a research partner, [send me an email](mailto:brandonlgusto@protonmail.com).
+I'm always glad to talk through a problem or show what Evolve can do.
