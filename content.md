@@ -20,7 +20,7 @@ for over three years at the Naval Undersea Warfare Center Division Newport,
 funded by the SMART SEED Award.
 
 I recently left the U.S. government to found [Arkaic](https://arkaic.inc). Our
-dual-use platform, [Evolve](https://arkaic.inc/evolve/), is built for
+dual-use platform, [Evolve](https://evolve.arkaic.inc), is built for
 distributed experimentation, simulation, and design, cutting the time it takes
 to find optimal designs. Evolve is currently in private beta. We are also
 pursuing SBIR awards for U.S. government R&D and welcome subcontracting
